@@ -1,0 +1,32 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "5000:5000"
+    environment:
+      - NODE_ENV=development
+      - PORT=5000
+      - FRONTEND_URL=http://localhost:5173
+      - JWT_SECRET=${JWT_SECRET:-civiccare-local-docker-jwt-secret}
+      - SIGNED_URL_SECRET=${SIGNED_URL_SECRET:-civiccare-local-docker-signed-secret}
+      - DATABASE_URL=${DATABASE_URL:-}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    volumes:
+      - civiccare_data:/app/data
+      - civiccare_uploads:/app/uploads
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+
+volumes:
+  civiccare_data:
+  civiccare_uploads:
+

@@ -1,0 +1,16 @@
+{
+  "name": "civiccare",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CivicCare Full-Stack Workspace Launcher",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend test && npm --prefix frontend test",
+    "build": "npm --prefix frontend run build"
+  }
+}
+

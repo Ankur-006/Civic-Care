@@ -1,0 +1,18 @@
+{
+  "name": "CivicCare – Civic Issue Reporting",
+  "short_name": "CivicCare",
+  "description": "AI-powered crowdsourced civic issue reporting, live camera capture, and real-time municipal resolution tracking.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "/icons/civiccare-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+

@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  :focus-visible {
+    outline: 3px solid #0284c7;
+    outline-offset: 2px;
+  }
+}
+
+.high-contrast {
+  filter: contrast(1.18);
+}
+
+.text-scale-sm {
+  font-size: 14px;
+}
+.text-scale-md {
+  font-size: 16px;
+}
+.text-scale-lg {
+  font-size: 18px;
+}
+.text-scale-xl {
+  font-size: 20px;
+}
+
+.leaflet-container {
+  z-index: 10;
+  font-family: inherit;
+}
+

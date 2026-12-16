@@ -1,0 +1,73 @@
+export const TRANSLATIONS = {
+  en: {
+    brand: 'CivicCare',
+    tagline: 'AI-Powered Civic Issue Reporting & Resolution',
+    captureAndReport: 'Capture & Report',
+    reportIssue: 'Report an Issue',
+    trackComplaint: 'Track Complaint',
+    liveMap: 'Live Issue Map',
+    dashboard: 'Dashboard',
+    community: 'Community',
+    leaderboard: 'Leaderboard',
+    signIn: 'Sign In',
+    signOut: 'Sign Out',
+    heroTitle: 'Report Civic Issues in Seconds. Track Every Step to Resolution.',
+    heroSubtitle:
+      'Snap a live geo-tagged photo, let CivicCare AI triage and route it to the right municipal department, and verify the repair with before-and-after evidence.',
+    howItWorks: 'How CivicCare Works',
+    categoriesTitle: 'Major Civic Complaint Categories',
+    resolvedTitle: 'Recently Resolved Civic Issues',
+    faqTitle: 'Frequently Asked Questions',
+    offlineBanner: 'You are offline. Captured complaints are saved safely in IndexedDB and will sync automatically.',
+    demoLabel: 'Demo Data',
+  },
+  hi: {
+    brand: 'CivicCare',
+    tagline: 'एआई-सक्षम नागरिक समस्या रिपोर्टिंग और समाधान प्रणाली',
+    captureAndReport: 'फोटो लें और रिपोर्ट करें',
+    reportIssue: 'समस्या दर्ज करें',
+    trackComplaint: 'शिकायत ट्रैक करें',
+    liveMap: 'लाइव समस्या मानचित्र',
+    dashboard: 'डैशबोर्ड',
+    community: 'समुदाय',
+    leaderboard: 'लीडरबोर्ड',
+    signIn: 'लॉग इन',
+    signOut: 'लॉग आउट',
+    heroTitle: 'कुछ ही सेकंड में नागरिक समस्याएं दर्ज करें। समाधान तक हर चरण ट्रैक करें।',
+    heroSubtitle:
+      'लाइव जियो-टैग की गई फोटो लें, CivicCare AI को सही नगर निगम विभाग तक पहुंचाने दें, और मरम्मत के बाद प्रमाण सत्यापित करें।',
+    howItWorks: 'CivicCare कैसे काम करता है',
+    categoriesTitle: 'प्रमुख शिकायत श्रेणियां',
+    resolvedTitle: 'हाल ही में हल की गई समस्याएं',
+    faqTitle: 'अक्सर पूछे जाने वाले प्रश्न',
+    offlineBanner: 'आप ऑफ़लाइन हैं। आपकी रिपोर्ट सुरक्षित रूप से सेव हो गई है और इंटरनेट आने पर सिंक हो जाएगी।',
+    demoLabel: 'डेमो डेटा',
+  },
+  bn: {
+    brand: 'CivicCare',
+    tagline: 'এআই-চালিত নাগরিক সমস্যা প্রতিবেদন ও সমাধান প্ল্যাটফর্ম',
+    captureAndReport: 'ছবি তুলুন ও রিপোর্ট করুন',
+    reportIssue: 'সমস্যা জানান',
+    trackComplaint: 'অভিযোগ ট্র্যাক করুন',
+    liveMap: 'লাইভ সমস্যা মানচিত্র',
+    dashboard: 'ড্যাশবোর্ড',
+    community: 'সম্প্রদায়',
+    leaderboard: 'লিডারবোর্ড',
+    signIn: 'সাইন ইন',
+    signOut: 'সাইন আউট',
+    heroTitle: 'কয়েক সেকেন্ডে নাগরিক সমস্যা রিপোর্ট করুন। সমাধান পর্যন্ত প্রতিটি ধাপ ট্র্যাক করুন।',
+    heroSubtitle:
+      'লাইভ জিও-ট্যাগ করা ছবি তুলুন, CivicCare AI সঠিক পৌর বিভাগে পৌঁছে দেবে এবং মেরামতের পর প্রমাণ যাচাই করুন।',
+    howItWorks: 'CivicCare কীভাবে কাজ করে',
+    categoriesTitle: 'প্রধান অভিযোগের বিভাগসমূহ',
+    resolvedTitle: 'সাম্প্রতিক সমাধান হওয়া সমস্যা',
+    faqTitle: 'সচরাচর জিজ্ঞাসিত প্রশ্ন',
+    offlineBanner: 'আপনি অফলাইনে আছেন। আপনার অভিযোগ নিরাপদে সংরক্ষিত হয়েছে এবং অনলাইন হলেই সিঙ্ক হবে।',
+    demoLabel: 'ডেমো ডেটা',
+  },
+};
+
+export function translate(lang, key) {
+  return TRANSLATIONS[lang]?.[key] || TRANSLATIONS.en[key] || key;
+}
+
